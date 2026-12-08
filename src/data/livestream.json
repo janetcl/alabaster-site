@@ -1,15 +1,15 @@
 {
   "upcoming": {
+    "url": "",
+    "date": "2026-12-13",
+    "label": "",
+    "title": ""
+  },
+  "last": {
     "url": "https://youtube.com/live/NHh7a5DH6sw",
     "date": "2026-12-06",
     "label": "Dec 6",
     "title": "Alabaster Group Sunday Service - 12/6/26"
   },
-  "last": {
-    "url": "https://youtube.com/live/djN0Msd8Ir4",
-    "date": "2026-11-29",
-    "label": "Nov 29",
-    "title": "Alabaster Group Sunday Service - 11/29/26"
-  },
-  "updated": "2026-12-06T02:58Z"
+  "updated": "2026-12-08T03:16Z"
 }
