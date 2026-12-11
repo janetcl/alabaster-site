@@ -1,28 +1,35 @@
 {
   "latest": {
-    "title": "In Due Season",
-    "iso": "2026-11-29",
-    "date": "Nov 29",
-    "long": "Sunday, Nov 29",
-    "url": "https://podcasts.apple.com/us/podcast/261129-in-due-season/id1704492988?i=1000805169792&uo=4"
+    "title": "Laugh at the Time to Come",
+    "iso": "2026-12-06",
+    "date": "Dec 6",
+    "long": "Sunday, Dec 6",
+    "url": "https://podcasts.apple.com/us/podcast/261206-laugh-at-the-time-to-come/id1704492988?i=1000806444502&uo=4"
   },
   "earlier": [
+    {
+      "title": "In Due Season",
+      "iso": "2026-11-29",
+      "date": "Nov 29",
+      "long": "Sunday, Nov 29",
+      "url": "https://podcasts.apple.com/us/podcast/261129-in-due-season/id1704492988?i=1000805169792&uo=4"
+    },
     {
       "title": "Total Dominion",
       "iso": "2026-11-22",
       "date": "Nov 22",
       "long": "Sunday, Nov 22",
       "url": "https://podcasts.apple.com/us/podcast/261122-total-dominion/id1704492988?i=1000804114085&uo=4"
-    },
-    {
-      "title": "The Residual",
-      "iso": "2026-11-15",
-      "date": "Nov 15",
-      "long": "Sunday, Nov 15",
-      "url": "https://podcasts.apple.com/us/podcast/261115-the-residual/id1704492988?i=1000802394925&uo=4"
     }
   ],
   "all": [
+    {
+      "title": "Laugh at the Time to Come",
+      "iso": "2026-12-06",
+      "date": "Dec 6",
+      "long": "Sunday, Dec 6",
+      "url": "https://podcasts.apple.com/us/podcast/261206-laugh-at-the-time-to-come/id1704492988?i=1000806444502&uo=4"
+    },
     {
       "title": "In Due Season",
       "iso": "2026-11-29",
@@ -99,13 +106,6 @@
       "date": "Sep 20",
       "long": "Sunday, Sep 20",
       "url": "https://podcasts.apple.com/us/podcast/260920-born-for-adversity/id1704492988?i=1000797958705&uo=4"
-    },
-    {
-      "title": "You Will Not Always Have Me",
-      "iso": "2026-09-13",
-      "date": "Sep 13",
-      "long": "Sunday, Sep 13",
-      "url": "https://podcasts.apple.com/us/podcast/260913-you-will-not-always-have-me/id1704492988?i=1000794568893&uo=4"
     }
   ]
 }
