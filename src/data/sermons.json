@@ -1,28 +1,35 @@
 {
   "latest": {
-    "title": "The Cost of Seeking",
-    "iso": "2026-12-13",
-    "date": "Dec 13",
-    "long": "Sunday, Dec 13",
-    "url": "https://podcasts.apple.com/us/podcast/261213-the-cost-of-seeking/id1704492988?i=1000807961173&uo=4"
+    "title": "A House That is His",
+    "iso": "2026-12-20",
+    "date": "Dec 20",
+    "long": "Sunday, Dec 20",
+    "url": "https://podcasts.apple.com/us/podcast/261220-a-house-that-is-his/id1704492988?i=1000809446823&uo=4"
   },
   "earlier": [
+    {
+      "title": "The Cost of Seeking",
+      "iso": "2026-12-13",
+      "date": "Dec 13",
+      "long": "Sunday, Dec 13",
+      "url": "https://podcasts.apple.com/us/podcast/261213-the-cost-of-seeking/id1704492988?i=1000807961173&uo=4"
+    },
     {
       "title": "Laugh at the Time to Come",
       "iso": "2026-12-06",
       "date": "Dec 6",
       "long": "Sunday, Dec 6",
       "url": "https://podcasts.apple.com/us/podcast/261206-laugh-at-the-time-to-come/id1704492988?i=1000806444502&uo=4"
-    },
-    {
-      "title": "In Due Season",
-      "iso": "2026-11-29",
-      "date": "Nov 29",
-      "long": "Sunday, Nov 29",
-      "url": "https://podcasts.apple.com/us/podcast/261129-in-due-season/id1704492988?i=1000805169792&uo=4"
     }
   ],
   "all": [
+    {
+      "title": "A House That is His",
+      "iso": "2026-12-20",
+      "date": "Dec 20",
+      "long": "Sunday, Dec 20",
+      "url": "https://podcasts.apple.com/us/podcast/261220-a-house-that-is-his/id1704492988?i=1000809446823&uo=4"
+    },
     {
       "title": "The Cost of Seeking",
       "iso": "2026-12-13",
@@ -99,13 +106,6 @@
       "date": "Oct 4",
       "long": "Sunday, Oct 4",
       "url": "https://podcasts.apple.com/us/podcast/261004-out-of-sheer-love/id1704492988?i=1000797958892&uo=4"
-    },
-    {
-      "title": "An Offering That Lasts",
-      "iso": "2026-09-27",
-      "date": "Sep 27",
-      "long": "Sunday, Sep 27",
-      "url": "https://podcasts.apple.com/us/podcast/260927-an-offering-that-lasts/id1704492988?i=1000797958565&uo=4"
     }
   ]
 }
